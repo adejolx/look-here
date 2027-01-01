@@ -56,3 +56,7 @@ Saved notes can be opened only by the extension's own pages. Websites cannot loa
 ## Build the store package
 
 `./package.sh` writes `dist/look-here-<version>.zip`. There is no build step: the files in `extension` are what runs.
+
+## License
+
+[MIT](LICENSE). The Archivo font keeps its own license, in `extension/fonts/OFL.txt`.
